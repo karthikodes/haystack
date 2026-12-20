@@ -18,7 +18,7 @@ class RegexTextExtractor:
     Extracts text from chat message or string input using a regex pattern.
 
     RegexTextExtractor parses input text or ChatMessages using a provided regular expression pattern.
-    It can be configured to search through all messages or only the last message in a list of ChatMessages.
+    When given a list of ChatMessages, it searches only the last message.
 
     ### Usage example
 
